@@ -12,7 +12,9 @@
   <meta property="og:title" content="Англійська мова на результат — репетитор Тетяна">
   <meta property="og:description" content="Індивідуальні заняття онлайн для дітей і дорослих. Від нуля до C1. Перше заняття — 500 грн.">
   <meta property="og:locale" content="uk_UA">
-  <!-- Коли додасте фото: <meta property="og:image" content="https://ВАШ-НІК.github.io/ВАШ-РЕПО/photo.jpg"> -->
+  <!-- ✏️ Картинка для прев'ю посилання: впишіть справжню адресу сайту і приберіть позначки коментаря навколо рядка
+  <meta property="og:image" content="https://ВАШ-НІК.github.io/preview.jpg">
+  -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,13 +39,13 @@
     :root {
       --ink: #1d2433;
       --muted: #5b6474;
-      --bg: #fbf8f3;
+      --bg: #f5f9fa;
       --card: #ffffff;
-      --accent: #d9542b;
-      --accent-dark: #b8431f;
-      --accent-soft: #fbe6dc;
-      --navy: #1f3a5f;
-      --line: #ebe4d8;
+      --accent: #1592a8;
+      --accent-dark: #0e7489;
+      --accent-soft: #d6f0f4;
+      --navy: #0d3b4c;
+      --line: #dde9ec;
       --radius: 18px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -62,7 +64,7 @@
     /* Header */
     header {
       position: sticky; top: 0; z-index: 10;
-      background: rgba(251, 248, 243, 0.92);
+      background: rgba(245, 249, 250, 0.92);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--line);
     }
@@ -102,9 +104,10 @@
 
     .portrait {
       position: relative; aspect-ratio: 4/5; border-radius: 28px;
-      background: linear-gradient(150deg, var(--navy), #2f5687);
+      background: linear-gradient(150deg, var(--navy), #17647a);
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 30px 60px -25px rgba(31, 58, 95, .45);
+      border: 6px solid #fff;
+      box-shadow: 22px 22px 0 var(--accent-soft), 0 30px 60px -25px rgba(13, 59, 76, .45);
     }
     .portrait img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
     .portrait .monogram { font-family: "Fraunces", serif; font-size: 9rem; color: rgba(255,255,255,.9); }
@@ -139,15 +142,15 @@
 
     /* Results */
     .results { background: var(--navy); color: #fff; }
-    .results .section-head p { color: #c4d0e0; }
-    .results .eyebrow { color: #ffb08f; }
+    .results .section-head p { color: #bcd9e0; }
+    .results .eyebrow { color: #7fdbe8; }
     .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .result {
       border: 1px solid rgba(255,255,255,.15); border-radius: var(--radius); padding: 30px;
       background: rgba(255,255,255,.04);
     }
-    .result b { display: block; font-family: "Fraunces", serif; font-size: 2.2rem; color: #ffb08f; margin-bottom: 8px; }
-    .result p { color: #dbe3ee; }
+    .result b { display: block; font-family: "Fraunces", serif; font-size: 2.2rem; color: #7fdbe8; margin-bottom: 8px; }
+    .result p { color: #d5e9ee; }
 
     /* Approach */
     .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: step; }
@@ -188,7 +191,7 @@
     /* CTA */
     .cta { padding: 90px 0; }
     .cta-box {
-      background: linear-gradient(135deg, var(--accent), #e9784f); color: #fff;
+      background: linear-gradient(135deg, var(--accent), #3cb7c9); color: #fff;
       border-radius: 30px; padding: 60px 50px; text-align: center;
     }
     .cta-box h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 14px; }
@@ -228,7 +231,7 @@
 
   <header>
     <div class="wrap nav">
-      <a href="#" class="logo">English<span>.</span>Tetiana</a>
+      <a href="#" class="logo">English<span>.</span>Tetyana</a>
       <nav class="nav-links">
         <a href="#directions">Напрями</a>
         <a href="#results">Результати</a>
@@ -258,9 +261,7 @@
           </div>
         </div>
         <div class="portrait">
-          <!-- Щоб показати фото: покладіть photo.jpg поруч з index.html
-               і замініть рядок нижче на: <img src="photo.jpg" alt="Тетяна, репетитор англійської"> -->
-          <span class="monogram">T</span>
+          <img src="photo.jpg" alt="Тетяна, репетитор англійської мови">
           <div class="bubble b1">🎓 Вступ до вишів Лондона та Дюссельдорфа</div>
           <div class="bubble b2">💬 Багато живої розмови</div>
         </div>
@@ -406,7 +407,6 @@
             <a class="contact-btn" href="https://t.me/USERNAME" target="_blank" rel="noopener">✈️ Telegram</a>
             <a class="contact-btn" href="viber://chat?number=%2B380000000000">💜 Viber</a>
             <a class="contact-btn" href="tel:+380000000000">📞 Подзвонити</a>
-            <a class="contact-btn" href="https://www.olx.ua/d/uk/obyavlenie/anglyska-mova-na-rezultat-ID11N2Z4.html" target="_blank" rel="noopener">🛍️ Написати на OLX</a>
           </div>
           <p class="quote">“English is not just a subject. It's your opportunity.”</p>
         </div>
